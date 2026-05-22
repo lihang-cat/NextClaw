@@ -1,0 +1,25 @@
+# ── Environment ──
+.venv/
+
+# ── User data (databases, logs, personal config) ──
+data/
+config.toml
+
+# ── IDE / OS ──
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Python cache ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# ── Misc ──
+*.log

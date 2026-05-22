@@ -1,0 +1,27 @@
+[app]
+name = "NextClaw Desktop"
+version = "0.2.0"
+language = "zh-CN"
+
+[models]
+default = "deepseek/deepseek-chat"
+default_api_base = ""
+default_api_key = ""
+sandbox_model = "deepseek/deepseek-chat"
+sandbox_api_base = ""
+sandbox_api_key = ""
+
+[orchestrator]
+max_retries = 3
+compress_threshold = 0.5
+
+[memory]
+warm_limit = 20
+cold_limit = 100
+
+[email]
+smtp_host = ""
+smtp_port = 465
+smtp_user = ""
+smtp_pass = ""
+from_address = ""
